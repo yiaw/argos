@@ -1,19 +1,29 @@
-<p align="center"><img src="assets/logo.svg" alt="Logo token-radar-01" width="96"></p>
+<p align="center"><img src="assets/logo.svg" alt="token-radar-01 logo" width="96"></p>
 
 # token-radar-01
 
-Radar peluncuran token untuk make.fun token-radar-01: dashboard dan pemantau token baru.
+Token launch radar entry for make.fun: a dashboard that watches newly launched tokens.
 
-## Isi repo
+![License MIT](https://img.shields.io/badge/license-MIT-green) ![TypeScript](https://img.shields.io/badge/typescript-blue)
 
-- `main.ts` dan `lib/` kode pemantau
-- `dashboard/` tampilan dashboard
-- `screenshots/` tangkapan layar
+## Features
 
-## Batas
+- `main.ts` and `lib/`: the token watcher
+- `dashboard/`: the radar dashboard UI
+- `screenshots/`: captured dashboard views
 
-Entry radar untuk make.fun, bukan alat trading. Tidak ada tanda tangan transaksi dari repo ini.
+## Usage
 
-## Lisensi
+This repository is a make.fun token-radar entry; run it in the make.fun environment it was built for. See `main.ts` for the entry point.
 
-MIT, lihat [LICENSE](LICENSE).
+## How it works
+
+The watcher polls for new token launches and surfaces them on the dashboard so launches can be spotted early.
+
+## Limitations
+
+A radar, not a trading tool. It does not sign transactions and gives no financial advice; always verify a token yourself before acting.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
