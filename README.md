@@ -27,3 +27,14 @@ A radar, not a trading tool. It does not sign transactions and gives no financia
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Freshness file check
+
+Validate `.makefun/freshness.json` before publishing so a truncated signature or a round pasted as text cannot ship unnoticed:
+
+```bash
+python3 tools/cek_freshness.py
+cd tools && python3 -m unittest -v
+```
+
+It checks the scheme, chain hash, round, signature, and wallet shapes without printing the signature or wallet values, exiting non-zero on any problem.
