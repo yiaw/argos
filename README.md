@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" alt="token-radar-01 logo" width="96"></p>
+<p align="center"><img src="assets/logo.svg" alt="Argos logo" width="96"></p>
 
-# token-radar-01
+# Argos
 
 Token launch radar entry for make.fun: a dashboard that watches newly launched tokens.
 
